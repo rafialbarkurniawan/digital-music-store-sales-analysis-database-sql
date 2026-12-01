@@ -1,0 +1,94 @@
+ANALYTICAL INSIGHTS & INTERPRETATION (CHINOOK DATABASE)
+======================================================
+
+All findings below are derived strictly from executed SQL queries against the
+Chinook SQLite database (412 invoices across 59 customers and 24 billing
+countries from 2021-01 to 2025-12, totaling 2,328.60 across 2,240 sold units)
+and the provided query result screenshots.
+
+1. GEOGRAPHIC SALES
+Question: Which country generates the highest invoice value?
+- Top Revenue Generator: The USA generates the highest total invoice value at
+  523.06 across 91 invoices, accounting for 22.46% of total revenue (2,328.60).
+- Runner-Up Markets: Canada ranks second with 303.96 (56 invoices, 13.05%
+  share), followed by France at 195.10 (35 invoices, 8.38% share) and Brazil
+  at 190.10 (35 invoices, 8.16% share).
+- Top-5 Concentration: Together, the top five countries (USA, Canada, France,
+  Brazil, and Germany at 156.48) account for 1,368.70, or 58.78% of all
+  invoice revenue across the 24 countries.
+
+2. MONTHLY SALES
+Question: Are there periods with increases or decreases in sales?
+- Baseline Stability: Across all 60 months (2021-01 to 2025-12), monthly sales
+  average 38.81 with a median of 37.62, and 43 out of 60 months sit exactly at
+  the 37.62 baseline.
+- Notable Increases (Peaks): Revenue rises above the baseline in specific
+  months, peaking in January 2022 (52.62), April 2023 (51.62), June 2023
+  (50.62), November 2025 (49.62), and August 2024 (47.62).
+- Notable Decreases (Dips): Revenue drops below the baseline in several months,
+  hitting its lowest point in November 2023 (23.76), followed by February 2025
+  (27.72), April 2025 (33.66), January 2021 (35.64), and September 2022
+  (36.63).
+
+3. GENRE PERFORMANCE
+Question: Which genre generates the highest revenue?
+- Highest Revenue & Volume: Rock generates the highest revenue at 826.65
+  (35.50% of total 2,328.60 revenue) from 835 units sold (37.28% of 2,240
+  total units).
+- Next Tier of Genres: Latin ranks second in revenue with 382.14 (386 units,
+  16.41% revenue share), followed by Metal at 261.36 (264 units, 11.22%
+  revenue share) and Alternative & Punk at 241.56 (244 units, 10.37% revenue
+  share).
+- Long Tail & Higher-Priced Media: Standard music tracks (UnitPrice = 0.99)
+  drive most unit volume, while genres containing higher-priced media tracks
+  (UnitPrice = 1.99, such as TV Shows at 93.53 from 47 units and Drama at
+  57.71 from 29 units) generate higher revenue per unit than low-volume
+  genres.
+
+4. CUSTOMER ANALYSIS
+Question: Is sales concentrated among a few customers?
+- Moderate / Low-to-Balanced Concentration: Sales are relatively evenly
+  distributed across the 59 customers, with individual lifetime purchase values
+  ranging from a minimum of 36.64 to a maximum of 49.62 (mean: 39.47, median:
+  37.62).
+- Top 10 Customers: The top 10 customers—led by Helena Holy (49.62), Richard
+  Cunningham (47.62), and Luis Rojas (46.62), each with 7 transactions—
+  collectively spend 451.20, representing 19.38% of total revenue (2,328.60).
+  Because the top 10 account for under one-fifth of total revenue and every
+  customer's spend stays within a narrow band (36.64-49.62), sales are not
+  heavily concentrated in a few outlier accounts.
+
+5. TRANSACTION ANALYSIS
+Question: How does the average transaction value differ across countries?
+- Country-Level Spread: Across all 24 countries, the overall mean invoice value
+  across 412 invoices is 5.65, while country averages range from 5.37 to 6.66
+  (a spread of 1.29).
+- Highest Average Transaction Values: Chile has the highest average invoice
+  value at 6.66 (7 invoices), followed by Hungary (6.52, 7 invoices), Ireland
+  (6.52, 7 invoices), Czech Republic (6.45, 14 invoices), and Austria (6.09,
+  7 invoices).
+- High-Volume vs. Lower-Average Markets: High-invoice-volume countries such as
+  the USA (91 invoices, 5.75 average) and Canada (56 invoices, 5.43 average)
+  sit near or slightly below the overall mean, while several countries (United
+  Kingdom, Argentina, Australia, Belgium, Denmark, Italy, Poland, and Spain)
+  share the lowest average invoice value of 5.37 (7 invoices each, except the
+  UK with 21 invoices).
+
+SUMMARY COMPARISON TABLE
+------------------------
+- Geographic Sales    | Highest revenue country: USA | 523.06 (91 invoices, 22.46% of total)
+- Monthly Sales       | Baseline 37.62 (43/60 months); peak 2022-01, low 2023-11 | High: 52.62 (2022-01) / Low: 23.76 (2023-11)
+- Genre Performance   | Top revenue & unit genre: Rock | 826.65 revenue (35.50%); 835 units (37.28%)
+- Customer Analysis   | Even distribution across 59 customers; top 10 share 19.38% | Range: 36.64-49.62; Top 10 sum: 451.20
+- Transaction Analysis| Highest avg invoice: Chile (6.66); lowest group: 5.37 | Overall avg (412 invoices): 5.65 across 24 countries
+
+DATASET LIMITATIONS
+-------------------
+- Simulated Data: Sales records represent simulated sample database data
+  rather than actual commercial business transactions.
+- Domain Scope: The dataset reflects a sample digital music store only.
+- Currency & Units: Monetary values follow the sample database's native
+  currency units without conversion to Indonesian Rupiah (IDR) or any other
+  currency without an explicit exchange rate and context.
+- Generalizability: Results cannot be used to infer broader music industry
+  trends or real-world consumer behavior.
